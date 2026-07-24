@@ -1546,6 +1546,8 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     font-size: 1.2rem;
     z-index: 99;
   }
+  .nav.open .nav__links a { color: #ffffff; }
+  .nav.open .nav__links a:hover { color: #E8C4A0; }
   .nav.open .nav__cta { display: inline-flex; }
 
   .mission__grid,
