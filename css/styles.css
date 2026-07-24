@@ -1539,7 +1539,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     flex-direction: column;
     position: fixed;
     inset: 0;
-    background: var(--bg-primary);
+    background: #0E1A3D;
     align-items: center;
     justify-content: center;
     gap: 2.5rem;
