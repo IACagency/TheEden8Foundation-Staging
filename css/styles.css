@@ -1263,7 +1263,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   gap: 0.4rem;
 }
 .feature-card h3 img {
-  margin-top: 0.25em;
+  margin-top: 0.5em;
   flex-shrink: 0;
   font-family: var(--font-display);
   font-size: 1.15rem;
