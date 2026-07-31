@@ -160,47 +160,6 @@ form?.addEventListener('submit', e => {
   window.location.href = `mailto:info@eden8foundation.org?subject=${sub}&body=${body}`;
 });
 
-/* --- Partner modal --- */
-(function initPartnerModal() {
-  const modal = document.getElementById('partner-modal');
-  if (!modal) return;
-
-  const backdrop = modal.querySelector('.partner-modal__backdrop');
-  const closeBtn = modal.querySelector('.partner-modal__close');
-  const modalName = document.getElementById('modal-name');
-  const modalDesc = document.getElementById('modal-desc');
-  const modalLink = document.getElementById('modal-link');
-  const modalFavicon = document.getElementById('modal-favicon');
-
-  function openModal(card) {
-    modalName.textContent = card.dataset.name;
-    modalDesc.textContent = card.dataset.desc;
-    modalLink.href = card.dataset.url;
-    modalFavicon.src = card.dataset.favicon;
-    modal.hidden = false;
-    document.body.style.overflow = 'hidden';
-    closeBtn.focus();
-  }
-
-  function closeModal() {
-    modal.hidden = true;
-    document.body.style.overflow = '';
-  }
-
-  document.querySelectorAll('.partner-card').forEach(card => {
-    card.addEventListener('click', () => openModal(card));
-    card.addEventListener('keydown', e => {
-      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openModal(card); }
-    });
-  });
-
-  closeBtn.addEventListener('click', closeModal);
-  backdrop.addEventListener('click', closeModal);
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && !modal.hidden) closeModal();
-  });
-})();
-
 /* --- Smooth scroll for anchor CTAs --- */
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
