@@ -1258,6 +1258,9 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 }
 
 .feature-card h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 400;
