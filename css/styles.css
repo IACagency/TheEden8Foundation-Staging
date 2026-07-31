@@ -1600,7 +1600,12 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 /* ============================================================
    PARTNER MODAL
    ============================================================ */
-.partner-card { cursor: pointer; }
+.partner-card {
+  cursor: pointer;
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
 
 .partner-modal {
   position: fixed;
