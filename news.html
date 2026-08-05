@@ -156,6 +156,34 @@
       </div>
     </section>
 
+    <!-- NEWSLETTER SIGNUP -->
+    <section class="section" aria-labelledby="newsletter-heading">
+      <div class="container" style="max-width: 640px; margin-inline: auto; text-align: center;">
+        <div class="fade-up">
+          <span class="rule-warm" style="margin-inline: auto;" aria-hidden="true"></span>
+          <span class="label label--accent" style="display:block; margin-block-end: 1rem;">Stay in the Loop</span>
+          <h2 id="newsletter-heading" style="font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 400; color: var(--text-cream); letter-spacing: -0.015em; margin-block-end: 1rem;">Get updates from Eden8.</h2>
+          <p style="color: var(--text-secondary); margin-block-end: 2rem;">Program launches, partnerships, news, and scholarship announcements — delivered to your inbox.</p>
+          <form id="newsletter-form" style="display: flex; gap: 0.75rem; max-width: 480px; margin-inline: auto; flex-wrap: wrap; justify-content: center;" novalidate>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              placeholder="Your email address"
+              required
+              autocomplete="email"
+              style="flex: 1; min-width: 220px; padding: 0.75rem 1rem; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text-primary); font-size: 1rem; font-family: var(--font-body); outline: none; transition: border-color 0.2s;"
+              onfocus="this.style.borderColor='var(--accent)'"
+              onblur="this.style.borderColor='var(--border)'"
+              aria-label="Email address for newsletter"
+            />
+            <button type="submit" class="btn btn--primary" style="white-space: nowrap;">Subscribe</button>
+          </form>
+          <p id="newsletter-msg" role="status" style="margin-block-start: 1rem; font-size: 0.9rem; color: var(--accent); min-height: 1.4em;"></p>
+        </div>
+      </div>
+    </section>
+
   </main>
 
   <footer class="footer" aria-label="Site footer">
