@@ -160,6 +160,19 @@ form?.addEventListener('submit', e => {
   window.location.href = `mailto:info@eden8foundation.org?subject=${sub}&body=${body}`;
 });
 
+/* --- Newsletter signup (mailto fallback) --- */
+const newsletterForm = document.getElementById('newsletter-form');
+newsletterForm?.addEventListener('submit', e => {
+  e.preventDefault();
+  const email = document.getElementById('newsletter-email')?.value.trim();
+  const msg   = document.getElementById('newsletter-msg');
+  if (!email) return;
+  const sub  = encodeURIComponent('Eden8 Newsletter Signup');
+  const body = encodeURIComponent(`Please add me to the Eden8 newsletter.\n\nEmail: ${email}`);
+  window.location.href = `mailto:info@eden8foundation.org?subject=${sub}&body=${body}`;
+  if (msg) msg.textContent = 'Opening your email client — thanks for signing up!';
+});
+
 /* --- Smooth scroll for anchor CTAs --- */
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
