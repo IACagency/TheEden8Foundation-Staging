@@ -1,4 +1,4 @@
-/* Eden 8 Foundation — Main JS */
+/* Eden8 Foundation — Main JS */
 
 
 /* --- Nav scroll state --- */
@@ -155,7 +155,7 @@ form?.addEventListener('submit', e => {
   const name = data.get('name') || '';
   const org  = data.get('organization') || '';
   const msg  = data.get('message') || '';
-  const sub  = encodeURIComponent(`[Eden 8 — ${type}] ${name}${org ? ' / ' + org : ''}`);
+  const sub  = encodeURIComponent(`[Eden8 — ${type}] ${name}${org ? ' / ' + org : ''}`);
   const body = encodeURIComponent(`Name: ${name}\nOrganization: ${org}\n\n${msg}`);
   window.location.href = `mailto:info@eden8foundation.org?subject=${sub}&body=${body}`;
 });
