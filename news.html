@@ -211,47 +211,47 @@
     </section>
 
     <!-- STAY CONNECTED -->
+    <!-- STAY CONNECTED + NEWSLETTER -->
     <section class="section" aria-label="Stay connected">
-      <div class="container" style="max-width: 640px; margin-inline: auto; text-align: center;">
-        <div class="fade-up">
-          <span class="rule-warm" style="margin-inline: auto;" aria-hidden="true"></span>
-          <h2 style="font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 400; color: var(--text-cream); letter-spacing: -0.015em; margin-block-end: 1rem;">Stay connected as we grow.</h2>
-          <p style="color: var(--text-secondary); margin-block-end: 2rem;">Follow us on YouTube for program updates, and check back here for foundation news as it happens.</p>
-          <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center;">
-            <a href="https://www.youtube.com/@TheEden8Foundation" target="_blank" rel="noopener" class="btn btn--primary">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:16px;height:16px;"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
-              YouTube
-            </a>
-            <a href="contact.html" class="btn btn--outline">Contact Us</a>
-          </div>
-        </div>
-      </div>
-    </section>
+      <div class="container">
+        <div class="two-col fade-up" style="align-items: start; gap: 4rem;">
 
-    <!-- NEWSLETTER SIGNUP -->
-    <section class="section" aria-labelledby="newsletter-heading">
-      <div class="container" style="max-width: 640px; margin-inline: auto; text-align: center;">
-        <div class="fade-up">
-          <span class="rule-warm" style="margin-inline: auto;" aria-hidden="true"></span>
-          <span class="label label--accent" style="display:block; margin-block-end: 1rem;">Stay in the Loop</span>
-          <h2 id="newsletter-heading" style="font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 400; color: var(--text-cream); letter-spacing: -0.015em; margin-block-end: 1rem;">Get updates from Eden8.</h2>
-          <p style="color: var(--text-secondary); margin-block-end: 2rem;">Program launches, partnerships, news, and scholarship announcements — delivered to your inbox.</p>
-          <form id="newsletter-form" style="display: flex; gap: 0.75rem; max-width: 480px; margin-inline: auto; flex-wrap: wrap; justify-content: center;" novalidate>
-            <input
-              type="email"
-              id="newsletter-email"
-              name="email"
-              placeholder="Your email address"
-              required
-              autocomplete="email"
-              style="flex: 1; min-width: 220px; padding: 0.75rem 1rem; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text-primary); font-size: 1rem; font-family: var(--font-body); outline: none; transition: border-color 0.2s;"
-              onfocus="this.style.borderColor='var(--accent)'"
-              onblur="this.style.borderColor='var(--border)'"
-              aria-label="Email address for newsletter"
-            />
-            <button type="submit" class="btn btn--primary" style="white-space: nowrap;">Subscribe</button>
-          </form>
-          <p id="newsletter-msg" role="status" style="margin-block-start: 1rem; font-size: 0.9rem; color: var(--accent); min-height: 1.4em;"></p>
+          <div class="two-col__a">
+            <span class="rule-warm" aria-hidden="true"></span>
+            <h2 style="font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 400; color: var(--text-cream); letter-spacing: -0.015em; margin-block-end: 1rem;">Stay connected as we grow.</h2>
+            <p style="color: var(--text-secondary); margin-block-end: 2rem;">Follow us on YouTube for program updates, and check back here for foundation news as it happens.</p>
+            <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+              <a href="https://www.youtube.com/@TheEden8Foundation" target="_blank" rel="noopener" class="btn btn--primary">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="width:16px;height:16px;"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                YouTube
+              </a>
+              <a href="contact.html" class="btn btn--outline">Contact Us</a>
+            </div>
+          </div>
+
+          <div class="two-col__b">
+            <span class="rule-warm" aria-hidden="true"></span>
+            <span class="label label--accent" style="display:block; margin-block-end: 0.75rem;">Stay in the Loop</span>
+            <h2 id="newsletter-heading" style="font-family: var(--font-display); font-size: clamp(1.5rem, 2.5vw, 2.2rem); font-weight: 400; color: var(--text-cream); letter-spacing: -0.015em; margin-block-end: 1rem;">Get updates from Eden8.</h2>
+            <p style="color: var(--text-secondary); margin-block-end: 1.5rem;">Program launches, partnerships, news, and scholarship announcements — delivered to your inbox.</p>
+            <form id="newsletter-form" style="display: flex; gap: 0.75rem; flex-wrap: wrap;" novalidate>
+              <input
+                type="email"
+                id="newsletter-email"
+                name="email"
+                placeholder="Your email address"
+                required
+                autocomplete="email"
+                style="flex: 1; min-width: 200px; padding: 0.75rem 1rem; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); color: var(--text-primary); font-size: 1rem; font-family: var(--font-body); outline: none; transition: border-color 0.2s;"
+                onfocus="this.style.borderColor='var(--accent)'"
+                onblur="this.style.borderColor='var(--border)'"
+                aria-label="Email address for newsletter"
+              />
+              <button type="submit" class="btn btn--primary" style="white-space: nowrap;">Subscribe</button>
+            </form>
+            <p id="newsletter-msg" role="status" style="margin-block-start: 1rem; font-size: 0.9rem; color: var(--accent); min-height: 1.4em;"></p>
+          </div>
+
         </div>
       </div>
     </section>
