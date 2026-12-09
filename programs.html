@@ -8,14 +8,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Programs – The Eden8 Foundation</title>
   <meta name="description" content="Eden8 Foundation programs: Mighty Tails – an original animated K–5 STEAM series on aviation and aerospace – plus upcoming scholarships and CTE pathways supporting a future-ready workforce." />
-  <link rel="canonical" href="https://j0nmichal.github.io/Eden8-dev-site/programs.html" />
+  <link rel="canonical" href="https://eden8foundation.org/programs.html" />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://j0nmichal.github.io/Eden8-dev-site/programs.html" />
+  <meta property="og:url" content="https://eden8foundation.org/programs.html" />
   <meta property="og:title" content="Programs – The Eden8 Foundation" />
   <meta property="og:description" content="Mighty Tails and more: Eden8 Foundation programs that expose and inspire K–12 students to aviation, aerospace, and future-ready career pathways." />
-  <meta property="og:image" content="https://j0nmichal.github.io/Eden8-dev-site/assets/images/og-home.jpg" />
+  <meta property="og:image" content="https://eden8foundation.org/assets/images/og-home.jpg" />
   <meta property="og:site_name" content="The Eden8 Foundation" />
-  <link rel="stylesheet" href="css/styles.css?v=38" />
+  <link rel="stylesheet" href="css/styles.css?v=51" />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
 </head>
 <body class="dark-hero">
@@ -27,8 +27,6 @@
           <img src="assets/images/TEF_LogoIcon_HorizontalWide.svg" alt="The Eden8 Foundation" height="32" style="display:block;">
         </a>
         <ul class="nav__links" role="list">
-          
-          
           <li><a href="programs.html">Programs</a></li>
           <li><a href="partnerships.html">Partnerships</a></li>
           <li><a href="news.html">News</a></li>
@@ -43,37 +41,189 @@
 
   <main>
 
-    <section class="page-hero" aria-labelledby="programs-title">
-      <div class="container">
+    <section class="page-hero page-hero--photo" id="programs-hero" aria-labelledby="programs-title" style="position:relative;overflow:hidden;">
+      <!-- Hero background slides -->
+      <div id="hero-bg-slides" style="position:absolute;inset:0;z-index:0;">
+        <div class="hero-bg-slide" style="position:absolute;inset:0;background-image:url('assets/images/labeam-classroom-hero.webp');background-size:cover;background-position:center 30%;opacity:1;transition:opacity 1.2s ease;"></div>
+        <div class="hero-bg-slide" style="position:absolute;inset:0;background-image:url('assets/images/westminster-01.webp');background-size:cover;background-position:center 40%;opacity:0;transition:opacity 1.2s ease;"></div>
+      </div>
+      <div class="container" style="position:relative;z-index:1;">
         <h1 id="programs-title">
-          Programs built to last<br/>
-          beyond the <em>classroom.</em>
+          In classrooms now.<br/>
+          <em>Built for what's next.</em>
         </h1>
         <p class="page-hero__sub">
-          We design and build education programs that lead to certification, apprenticeships, and career placement in aviation, aerospace, and emerging technologies – starting with exposure and inspiration in elementary school.
+          We have designed and deployed education programs that begin with exposure and inspiration in elementary school and lead to certification, apprenticeships, and career placement in aviation, aerospace, and emerging technologies.
         </p>
+      </div>
+      <!-- Hero slide indicators -->
+      <div id="hero-indicators" style="position:absolute;bottom:1.25rem;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;z-index:2;">
+        <button class="hero-dot" aria-label="Slide 1" style="width:8px;height:8px;border-radius:50%;border:none;cursor:pointer;padding:0;background:#fff;transition:background 0.2s;"></button>
+        <button class="hero-dot" aria-label="Slide 2" style="width:8px;height:8px;border-radius:50%;border:none;cursor:pointer;padding:0;background:rgba(255,255,255,0.35);transition:background 0.2s;"></button>
+        <span id="hero-counter" style="font-size:0.65rem;font-weight:600;color:rgba(255,255,255,0.7);letter-spacing:0.05em;margin-left:4px;">1 / 2</span>
+      </div>
+      <script>
+      (function(){
+        var slides = document.querySelectorAll('#hero-bg-slides .hero-bg-slide');
+        var dots = document.querySelectorAll('#hero-indicators .hero-dot');
+        var counter = document.getElementById('hero-counter');
+        var total = slides.length;
+        var cur = 0;
+        function go(n) {
+          slides[cur].style.opacity = '0';
+          cur = (n + total) % total;
+          slides[cur].style.opacity = '1';
+          dots.forEach(function(d,i){ d.style.background = i===cur ? '#fff' : 'rgba(255,255,255,0.35)'; });
+          counter.textContent = (cur+1) + ' / ' + total;
+        }
+        dots.forEach(function(d,i){ d.addEventListener('click', function(){ go(i); }); });
+        setInterval(function(){ go(cur+1); }, 5000);
+      })();
+      </script>
+    </section>
+
+    <!-- EIGHT COMPETENCIES -->
+    <section class="section section--alt" aria-label="Eight core competencies" style="padding-block:3rem;background:#08134d;">
+      <div class="container" style="display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;">
+        <div>
+<h2 style="color:var(--text-cream);">Eight competencies.<br><em>Built to last.</em></h2>
+          <p style="margin-block-start:1rem;color:rgba(242,236,224,0.7);">Technical skills become obsolete. Credentials get automated. These eight capabilities hold their value no matter how fast the landscape shifts.</p>
+        </div>
+        <div style="display:flex;justify-content:center;">
+          <img src="assets/images/eden8-competencies.webp" alt="Eight core competencies: Systems Thinking, Agency, AI & Autonomy Literacy, Ethical Reasoning, Emotional Intelligence, Entrepreneurship, Critical Thinking, Adaptability" style="max-width:460px;width:100%;height:auto;display:block;" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <!-- CLASSROOMS IN ACTION -->
+    <section class="section section--alt" aria-label="Classrooms in action" style="background:#0a1540;">
+      <div class="container">
+        <div class="section__header fade-up" style="max-width:640px;margin-block-end:3rem;">
+          <span class="label label--accent" style="display:block;margin-block-end:1rem;color:var(--accent-warm);">In the Field</span>
+          <h2 style="color:var(--text-cream);">Classrooms in action.</h2>
+        </div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+
+          <!-- Slideshow: Westminster -->
+          <div class="e8-slideshow" id="slideshow-westminster">
+            <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin-block-end:0.75rem;">Westminster STEAM Magnet Elementary — Venice, CA</p>
+            <div style="position:relative;overflow:hidden;border-radius:6px;background:#000;">
+              <div class="e8-slides" style="display:flex;transition:transform 0.4s ease;">
+                <div style="min-width:100%;position:relative;">
+                  <img src="assets/images/westminster-class.webp" alt="AAM: Powered Lift lesson at Westminster STEAM Magnet Elementary" style="width:100%;height:300px;object-fit:cover;display:block;">
+                  <div style="position:absolute;bottom:0;left:0;right:0;padding:0.75rem 1rem;background:linear-gradient(to top,rgba(8,19,77,0.9) 60%,transparent);">
+                    <p style="font-size:0.75rem;font-weight:600;color:#fff;margin:0 0 0.15rem;">AAM: Powered Lift lesson</p>
+                    <p style="font-size:0.68rem;color:rgba(242,236,224,0.8);margin:0;">Students learn about Advanced Air Mobility</p>
+                  </div>
+                </div>
+                <div style="min-width:100%;position:relative;">
+                  <img src="assets/images/westminster-01.webp" alt="Mighty Tails screening at Westminster STEAM Magnet Elementary" style="width:100%;height:300px;object-fit:cover;display:block;">
+                  <div style="position:absolute;bottom:0;left:0;right:0;padding:0.75rem 1rem;background:linear-gradient(to top,rgba(8,19,77,0.9) 60%,transparent);">
+                    <p style="font-size:0.75rem;font-weight:600;color:#fff;margin:0 0 0.15rem;">Mighty Tails Stories</p>
+                    <p style="font-size:0.68rem;color:rgba(242,236,224,0.8);margin:0;">The animated series engages kids with real life advancements</p>
+                  </div>
+                </div>
+                <div style="min-width:100%;position:relative;">
+                  <img src="assets/images/westminster-03.webp" alt="Activities and completion certificates at Westminster STEAM Magnet Elementary" style="width:100%;height:300px;object-fit:cover;display:block;">
+                  <div style="position:absolute;bottom:0;left:0;right:0;padding:0.75rem 1rem;background:linear-gradient(to top,rgba(8,19,77,0.9) 60%,transparent);">
+                    <p style="font-size:0.75rem;font-weight:600;color:#fff;margin:0 0 0.15rem;">Activities &amp; completion certificates</p>
+                    <p style="font-size:0.68rem;color:rgba(242,236,224,0.8);margin:0;">Students celebrate finishing the Mighty Tails A&amp;M Program</p>
+                  </div>
+                </div>
+              </div>
+              <button class="e8-prev" aria-label="Previous" style="position:absolute;top:50%;left:0.5rem;transform:translateY(-50%);background:rgba(8,19,77,0.7);border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;color:#fff;font-size:1rem;display:flex;align-items:center;justify-content:center;">&#8249;</button>
+              <button class="e8-next" aria-label="Next" style="position:absolute;top:50%;right:0.5rem;transform:translateY(-50%);background:rgba(8,19,77,0.7);border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;color:#fff;font-size:1rem;display:flex;align-items:center;justify-content:center;">&#8250;</button>
+              <div class="e8-dots" style="position:absolute;bottom:3.75rem;left:1rem;display:flex;gap:5px;align-items:center;"></div>
+              <div class="e8-counter" style="position:absolute;bottom:3.75rem;right:1rem;font-size:0.65rem;font-weight:600;color:rgba(255,255,255,0.7);letter-spacing:0.05em;"></div>
+            </div>
+          </div>
+
+          <!-- Slideshow: UCLA BEAM -->
+          <div class="e8-slideshow" id="slideshow-beam">
+            <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin-block-end:0.75rem;">UCLA BEAM STEM — Title 1 Schools, Los Angeles, CA</p>
+            <div style="position:relative;overflow:hidden;border-radius:6px;background:#000;">
+              <div class="e8-slides" style="display:flex;transition:transform 0.4s ease;">
+                <div style="min-width:100%;position:relative;">
+                  <img src="assets/images/labeam-classroom-1.webp" alt="Mighty Tails screening at UCLA BEAM STEM classroom" style="width:100%;height:300px;object-fit:cover;display:block;">
+                  <div style="position:absolute;bottom:0;left:0;right:0;padding:0.75rem 1rem;background:linear-gradient(to top,rgba(8,19,77,0.9) 60%,transparent);">
+                    <p style="font-size:0.75rem;font-weight:600;color:#fff;margin:0 0 0.15rem;">In the classroom</p>
+                    <p style="font-size:0.68rem;color:rgba(242,236,224,0.8);margin:0;">UCLA student educators bring the program to elementary classrooms</p>
+                  </div>
+                </div>
+                <div style="min-width:100%;position:relative;">
+                  <img src="assets/images/labeam-classroom-3.webp" alt="Hands-on engineering activity at UCLA BEAM STEM classroom" style="width:100%;height:300px;object-fit:cover;display:block;">
+                  <div style="position:absolute;bottom:0;left:0;right:0;padding:0.75rem 1rem;background:linear-gradient(to top,rgba(8,19,77,0.9) 60%,transparent);">
+                    <p style="font-size:0.75rem;font-weight:600;color:#fff;margin:0 0 0.15rem;">Hands-on engineering activity</p>
+                    <p style="font-size:0.68rem;color:rgba(242,236,224,0.8);margin:0;"> </p>
+                  </div>
+                </div>
+                <div style="min-width:100%;position:relative;">
+                  <img src="assets/images/labeam-classroom-4.webp" alt="Balloon car build challenge at UCLA BEAM STEM classroom" style="width:100%;height:300px;object-fit:cover;display:block;">
+                  <div style="position:absolute;bottom:0;left:0;right:0;padding:0.75rem 1rem;background:linear-gradient(to top,rgba(8,19,77,0.9) 60%,transparent);">
+                    <p style="font-size:0.75rem;font-weight:600;color:#fff;margin:0 0 0.15rem;">Balloon car build challenge</p>
+                    <p style="font-size:0.68rem;color:rgba(242,236,224,0.8);margin:0;"> </p>
+                  </div>
+                </div>
+              </div>
+              <button class="e8-prev" aria-label="Previous" style="position:absolute;top:50%;left:0.5rem;transform:translateY(-50%);background:rgba(8,19,77,0.7);border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;color:#fff;font-size:1rem;display:flex;align-items:center;justify-content:center;">&#8249;</button>
+              <button class="e8-next" aria-label="Next" style="position:absolute;top:50%;right:0.5rem;transform:translateY(-50%);background:rgba(8,19,77,0.7);border:none;border-radius:50%;width:32px;height:32px;cursor:pointer;color:#fff;font-size:1rem;display:flex;align-items:center;justify-content:center;">&#8250;</button>
+              <div class="e8-dots" style="position:absolute;bottom:3.75rem;left:1rem;display:flex;gap:5px;align-items:center;"></div>
+              <div class="e8-counter" style="position:absolute;bottom:3.75rem;right:1rem;font-size:0.65rem;font-weight:600;color:rgba(255,255,255,0.7);letter-spacing:0.05em;"></div>
+            </div>
+          </div>
+
+        </div>
+
+        <script>
+        document.querySelectorAll('.e8-slideshow').forEach(function(ss) {
+          var slides = ss.querySelector('.e8-slides');
+          var total = slides.children.length;
+          var cur = 0;
+          var dotsEl = ss.querySelector('.e8-dots');
+          var counterEl = ss.querySelector('.e8-counter');
+          var dots = [];
+          for (var i = 0; i < total; i++) {
+            var d = document.createElement('button');
+            d.style.cssText = 'width:7px;height:7px;border-radius:50%;border:none;cursor:pointer;padding:0;background:rgba(255,255,255,0.4);transition:background 0.2s;flex-shrink:0;';
+            d.setAttribute('aria-label', 'Slide ' + (i+1));
+            dotsEl.appendChild(d);
+            dots.push(d);
+          }
+          function go(n) {
+            cur = (n + total) % total;
+            slides.style.transform = 'translateX(-' + (cur * 100) + '%)';
+            dots.forEach(function(d,i){ d.style.background = i===cur ? '#fff' : 'rgba(255,255,255,0.35)'; });
+            counterEl.textContent = (cur+1) + ' / ' + total;
+          }
+          go(0);
+          ss.querySelector('.e8-prev').addEventListener('click', function(){ go(cur-1); });
+          ss.querySelector('.e8-next').addEventListener('click', function(){ go(cur+1); });
+          dots.forEach(function(d,i){ d.addEventListener('click', function(){ go(i); }); });
+        });
+        </script>
       </div>
     </section>
 
     <!-- FLAGSHIP: MIGHTY TAILS -->
-    <section class="section" id="mighty-tails" aria-labelledby="mt-heading">
+    <section class="section section--alt" id="mighty-tails" aria-labelledby="mt-heading">
       <div class="container">
         <div class="two-col">
           <div class="two-col__a">
             <span class="rule-warm" aria-hidden="true"></span>
             <span class="label label--accent" style="display:block; margin-block-end: 1rem;">Flagship Program</span>
             <h2 id="mt-heading" class="fade-up" style="margin-block-end: 1.5rem;">
-              <img src="assets/images/MT_LogoTM.png" alt="Mighty Tails" style="max-width: 320px; width: 100%; height: auto; display: block;">
+              <img src="assets/images/Mighty Tails Logo.webp" alt="Mighty Tails" style="max-width: 320px; width: 100%; height: auto; display: block;">
             </h2>
             <div class="prose fade-up fade-up-delay-1">
-              <p class="lead">Through storytelling, adventure, and real-world innovation concepts, Mighty Tails™ introduces the next generation to fields shaping our future, from advanced air mobility to robotics and engineering, while building confidence, curiosity, and problem-solving skills.</p>
+              <p class="lead">Through storytelling, adventure, and real-world innovation concepts, Mighty Tails® introduces the next generation to fields shaping our future, from advanced air mobility to robotics and engineering, while building confidence, curiosity, and problem-solving skills.</p>
               <p>Each episode of Mighty Tails follows characters navigating real-world challenges rooted in aviation and aerospace science. The storytelling is kid-forward and action-oriented. The science underneath is rigorous, teacher-verified, and mapped directly to Next Generation Science Standards (NGSS) and Common Core.</p>
               <p>Mighty Tails is built for underserved classrooms – schools where enrichment budgets are smallest and early STEAM exposure is rarest. Every episode ships with lesson plans, vocabulary guides, and hands-on activities. Teachers get a complete teaching system, not just a video to play.</p>
-              <p>Mighty Tails is a registered trademark. Its original music and script are protected by federal copyright — reflecting the depth of creative and intellectual investment behind the program.</p>
+              <p>Mighty Tails® holds a federal service mark registration in Class 41 for education and entertainment (USPTO Reg. No. 8,375,870). Its original music and script are protected by federal copyright  -  reflecting the depth of creative and intellectual investment behind the program.</p>
 
               <div class="pullquote">
                 <p>"Mighty Tails makes aerospace feel like it was made for kids like mine."</p>
-                <cite>2nd Grade Teacher: Westminster Magnet</cite>
+                <cite>2nd Grade Teacher, Westminster STEAM Magnet Elementary School</cite>
               </div>
 
               <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-block-start: 2rem;">
@@ -97,34 +247,161 @@
       </div>
     </section>
 
-    <!-- WHAT MIGHTY TAILS COVERS -->
-    <section class="section section--alt" aria-labelledby="mt-pillars-heading">
-      <div class="container">
-        <div class="section__header fade-up" style="max-width: 640px;">
-          <span class="label label--accent" style="display:block; margin-block-end: 1rem;">What Students Learn</span>
-          <h2 id="mt-pillars-heading">More than aviation. A foundation for the <em>future economy.</em></h2>
+    <div style="display:none;" aria-hidden="true"><div>
+          <!-- 01 Systems Thinking -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <circle cx="12" cy="12" r="2.5"/><circle cx="4.5" cy="5.5" r="2"/><circle cx="19.5" cy="5.5" r="2"/><circle cx="4.5" cy="18.5" r="2"/><circle cx="19.5" cy="18.5" r="2"/>
+              <line x1="6.3" y1="6.8" x2="10.5" y2="10.8"/><line x1="17.7" y1="6.8" x2="13.5" y2="10.8"/><line x1="6.3" y1="17.2" x2="10.5" y2="13.2"/><line x1="17.7" y1="17.2" x2="13.5" y2="13.2"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">01</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">Systems Thinking</h3>
+            </div>
+          </div>
+          <!-- 02 Agency -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <path d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">02</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">Agency</h3>
+            </div>
+          </div>
+          <!-- 03 AI & Autonomy Literacy -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/>
+              <line x1="2" y1="9" x2="4" y2="9"/><line x1="20" y1="9" x2="22" y2="9"/><line x1="2" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22" y2="12"/><line x1="2" y1="15" x2="4" y2="15"/><line x1="20" y1="15" x2="22" y2="15"/>
+              <line x1="9" y1="2" x2="9" y2="4"/><line x1="12" y1="2" x2="12" y2="4"/><line x1="15" y1="2" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="22"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="15" y1="20" x2="15" y2="22"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">03</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">AI &amp; Autonomy Literacy</h3>
+            </div>
+          </div>
+          <!-- 04 Ethical Reasoning -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <path d="M12 3v18M12 3L6 7.5M12 3l6 4.5"/><path d="M3 7.5l9 0M12 7.5l9 0"/>
+              <path d="M5 7.5c0 2.5 1.5 4.5 4 5.5"/><path d="M19 7.5c0 2.5-1.5 4.5-4 5.5"/>
+              <ellipse cx="6.5" cy="13.5" rx="3.5" ry="1.5"/><ellipse cx="17.5" cy="13.5" rx="3.5" ry="1.5"/>
+              <line x1="5" y1="21" x2="19" y2="21"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">04</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">Ethical Reasoning</h3>
+            </div>
+          </div>
+          <!-- 05 Emotional Intelligence -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+              <circle cx="9.5" cy="11" r="0.6" fill="var(--accent-warm)" stroke="none"/><circle cx="14.5" cy="11" r="0.6" fill="var(--accent-warm)" stroke="none"/>
+              <path d="M9 14.5c.8 1.2 2 1.8 3 1.8s2.2-.6 3-1.8"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">05</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">Emotional Intelligence</h3>
+            </div>
+          </div>
+          <!-- 06 Entrepreneurship -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <path d="M9 18h6M10 21h4"/>
+              <path d="M12 2C8.5 2 6 4.5 6 8c0 2.4 1.2 4.4 3 5.6V15h6v-1.4c1.8-1.2 3-3.2 3-5.6 0-3.5-2.5-6-6-6z"/>
+              <line x1="12" y1="2" x2="12" y2="5"/><line x1="4.2" y1="4.2" x2="6.3" y2="6.3"/><line x1="19.8" y1="4.2" x2="17.7" y2="6.3"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">06</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">Entrepreneurship</h3>
+            </div>
+          </div>
+          <!-- 07 Critical Thinking -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <circle cx="10.5" cy="10.5" r="6.5"/>
+              <line x1="15.5" y1="15.5" x2="22" y2="22"/><line x1="10.5" y1="7" x2="10.5" y2="10.5"/><line x1="10.5" y1="12" x2="10.5" y2="14"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">07</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">Critical Thinking</h3>
+            </div>
+          </div>
+          <!-- 08 Adaptability -->
+          <div style="border:1px solid var(--rule);border-radius:8px;padding:1.5rem 1.25rem;display:flex;flex-direction:column;gap:0.75rem;">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="var(--accent-warm)" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="opacity:0.75;flex-shrink:0;">
+              <path d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+            </svg>
+            <div>
+              <p style="font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent-warm);margin:0 0 0.3rem;">08</p>
+              <h3 style="font-size:1rem;margin:0;line-height:1.3;">Adaptability</h3>
+            </div>
+          </div>
         </div>
-        <div class="feature-grid fade-up fade-up-delay-1" role="list">
-          <div class="feature-card" role="listitem">
-            <svg class="feature-card__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
-            </svg>
-            <h3>Aviation &amp; Aerospace</h3>
-            <p>The principles of flight, aircraft systems, drone technology, and Advanced Air Mobility – introduced through story and made accessible before age 10.</p>
+      </div>
+    </section>
+
+    <!-- FUTURE READY WORKFORCE / PURDUE AI RACING -->
+    <section class="section section--alt" id="purdue-ai-racing" aria-labelledby="purdue-heading">
+      <div class="container">
+        <div class="two-col">
+          <div class="two-col__a">
+            <span class="rule-warm" aria-hidden="true"></span>
+            <span class="label label--accent" style="display:block; margin-block-end: 1rem;">Future Ready Workforce</span>
+            <h2 id="purdue-heading" class="fade-up" style="color: var(--text-cream);">AI and Autonomy Literacy</h2>
+            <div class="prose fade-up fade-up-delay-1">
+              <p class="lead">The jobs that will define the next economy don't exist yet. What lasts isn't a credential  -  it's the ability to reason under uncertainty, direct intelligent machines, build trust with other people, and keep learning when everything changes. That's the workforce we're building toward. Purdue AI Racing is the first program designed around it.</p>
+              <p>Purdue AI Racing is a Purdue University College of Engineering student team competing in the Indy Autonomous Challenge. As Eden 8's presenting sponsor, the team brings our students into direct contact with autonomous vehicle development  -  systems thinking, AI literacy, and engineering judgment all operating at once, at speed, with real consequences.</p>
+              <p>The team set a new track record at WeatherTech Raceway Laguna Seca  -  the first autonomous car to break the 1:28 barrier  -  and returns to Monterey in September 2027. For students in the Monterey Bay, this is personal: a world-class autonomous vehicle program competing on a track in their own backyard.</p>
+              <div style="display: flex; gap: 1rem; flex-wrap: wrap; margin-block-start: 1.5rem;">
+                <a href="https://engineering.purdue.edu/Initiatives/AutoSystems/PAIR" target="_blank" rel="noopener" class="btn btn--primary">Learn About Purdue AI Racing</a>
+                <a href="https://engineering.purdue.edu/Engr/AboutUs/News/Spotlights/2026/2026-1112-mighty-tails-title-sponsor-purdue-ai-racing" target="_blank" rel="noopener" class="btn btn--outline">Read the Press Release</a>
+
+              </div>
+            </div>
           </div>
-          <div class="feature-card" role="listitem">
-            <svg class="feature-card__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
-            </svg>
-            <h3>STEAM Fundamentals</h3>
-            <p>Science, technology, engineering, art, and mathematics woven into every episode – aligned to NGSS and Common Core so adoption is seamless for educators.</p>
-          </div>
-          <div class="feature-card" role="listitem">
-            <svg class="feature-card__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
-            </svg>
-            <h3>Career Identity</h3>
-            <p>Representation and exposure that help students see themselves as future pilots, engineers, drone operators, and technicians – before they decide these fields aren't for them.</p>
+          <div class="two-col__b fade-up fade-up-delay-2">
+            <div class="slideshow" id="purdue-slideshow" style="position: relative; border-radius: 8px; overflow: hidden;">
+              <div class="slideshow__slides" style="display: flex; transition: transform 0.5s ease;">
+                <img src="assets/images/purdue-photo-1.jpg" alt="Purdue AI Racing with Eden 8 students" style="width: 100%; flex-shrink: 0; display: block; object-fit: cover; aspect-ratio: 3/2;">
+                <img src="assets/images/purdue-photo-2.jpg" alt="Purdue AI Racing with Eden 8 students" style="width: 100%; flex-shrink: 0; display: block; object-fit: cover; aspect-ratio: 3/2;">
+                <img src="assets/images/purdue-photo-3.jpg" alt="Purdue AI Racing with Eden 8 students" style="width: 100%; flex-shrink: 0; display: block; object-fit: cover; aspect-ratio: 3/2;">
+                <img src="assets/images/purdue-photo-4.jpg" alt="Purdue AI Racing with Eden 8 students" style="width: 100%; flex-shrink: 0; display: block; object-fit: cover; aspect-ratio: 3/2;">
+                <img src="assets/images/purdue-photo-5.jpg" alt="Purdue AI Racing with Eden 8 students" style="width: 100%; flex-shrink: 0; display: block; object-fit: cover; aspect-ratio: 3/2;">
+              </div>
+              <button onclick="slideshowPrev('purdue-slideshow')" aria-label="Previous image" style="position:absolute;top:50%;left:0.5rem;transform:translateY(-50%);background:rgba(0,0,0,0.45);color:#fff;border:none;border-radius:50%;width:2rem;height:2rem;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;">&#8249;</button>
+              <button onclick="slideshowNext('purdue-slideshow')" aria-label="Next image" style="position:absolute;top:50%;right:0.5rem;transform:translateY(-50%);background:rgba(0,0,0,0.45);color:#fff;border:none;border-radius:50%;width:2rem;height:2rem;cursor:pointer;font-size:1rem;display:flex;align-items:center;justify-content:center;">&#8250;</button>
+              <div id="purdue-slideshow-dots" style="position:absolute;bottom:0.6rem;left:50%;transform:translateX(-50%);display:flex;gap:0.4rem;"></div>
+            </div>
+            <script>
+              (function() {
+                var id = 'purdue-slideshow';
+                var current = 0;
+                var el = document.getElementById(id);
+                var slides = el.querySelector('.slideshow__slides');
+                var count = slides.children.length;
+                var dotsEl = document.getElementById(id + '-dots');
+                for (var i = 0; i < count; i++) {
+                  var d = document.createElement('button');
+                  d.style.cssText = 'width:8px;height:8px;border-radius:50%;border:none;background:rgba(255,255,255,0.5);cursor:pointer;padding:0;';
+                  d.setAttribute('aria-label', 'Go to slide ' + (i+1));
+                  d.dataset.i = i;
+                  d.addEventListener('click', function(){ go(+this.dataset.i); });
+                  dotsEl.appendChild(d);
+                }
+                function go(n) {
+                  current = (n + count) % count;
+                  slides.style.transform = 'translateX(-' + (current * 100) + '%)';
+                  Array.from(dotsEl.children).forEach(function(d,i){ d.style.background = i===current ? '#fff' : 'rgba(255,255,255,0.5)'; });
+                }
+                window.slideshowPrev = function(sid){ if(sid===id) go(current-1); };
+                window.slideshowNext = function(sid){ if(sid===id) go(current+1); };
+                go(0);
+                setInterval(function(){ go(current+1); }, 5000);
+              })();
+            </script>
           </div>
         </div>
       </div>
@@ -152,7 +429,7 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 00-2.658-.813A59.905 59.905 0 0112 3.493a59.902 59.902 0 0110.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.697 50.697 0 0112 13.489a50.702 50.702 0 017.74-3.342M6.75 15a.75.75 0 100-1.5.75.75 0 000 1.5zm0 0v-3.675A55.378 55.378 0 0112 8.443m-7.007 11.55A5.981 5.981 0 006.75 15.75v-1.5" />
             </svg>
             <h3>Student Scholarships</h3>
-            <p>Support for students pursuing aviation, aerospace, and CTE credentials – including Aviation Maintenance Technician (AMT) and Certified Flight Instructor (CFI) pathways.</p>
+            <p>Support for students pursuing aviation, aerospace, transportation and CTE credentials – including Aviation Maintenance Technician (AMT) and Certified Flight Instructor (CFI) pathways.</p>
           </div>
           <div class="feature-card" role="listitem">
             <svg class="feature-card__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
@@ -177,18 +454,35 @@
       </div>
     </section>
 
-    <!-- WHAT'S NEXT -->
-    <section class="section section--alt" aria-labelledby="next-heading">
-      <div class="container" style="max-width: 760px; margin-inline: auto;">
-        <div class="fade-up">
-          <span class="rule-warm" aria-hidden="true"></span>
-          <blockquote style="font-family: var(--font-display); font-size: clamp(1.3rem, 2.5vw, 2rem); font-weight: 400; line-height: 1.4; color: var(--text-cream); letter-spacing: -0.01em; margin-block-end: 2rem;">
-            "Mighty Tails is the first program. Not the last. We are building a methodology, not a single show."
-          </blockquote>
-          <p style="color: var(--text-secondary); margin-block-end: 2rem;">
-            Future Eden8 programs will follow the same framework: identify sectors where workforce need is acute and early exposure is absent, build content that meets students at their level, and deploy in communities where the impact is highest. Robotics, sustainability, transportation, and advanced manufacturing are all on the roadmap.
-          </p>
-          <a href="contact.html" class="btn btn--primary">Get Involved</a>
+    <!-- WHAT MIGHTY TAILS COVERS -->
+    <section class="section" aria-labelledby="mt-pillars-heading">
+      <div class="container">
+        <div class="section__header fade-up" style="max-width: 640px;">
+          <span class="label label--accent" style="display:block; margin-block-end: 1rem;">What Students Learn</span>
+          <h2 id="mt-pillars-heading">More than education. A foundation for the <em>future economy.</em></h2>
+        </div>
+        <div class="feature-grid fade-up fade-up-delay-1" role="list">
+          <div class="feature-card" role="listitem">
+            <svg class="feature-card__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z" />
+            </svg>
+            <h3>Aviation, Aerospace &amp; Automotive</h3>
+            <p>The principles of flight, aircraft systems, drone technology, Advanced Air Mobility, and automotive technology — introduced through story and made accessible before age 10.</p>
+          </div>
+          <div class="feature-card" role="listitem">
+            <svg class="feature-card__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
+            </svg>
+            <h3>STEAM Fundamentals</h3>
+            <p>Science, technology, engineering, art, and mathematics woven into every episode – aligned to NGSS and Common Core so adoption is seamless for educators.</p>
+          </div>
+          <div class="feature-card" role="listitem">
+            <svg class="feature-card__icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+            </svg>
+            <h3>Career Identity</h3>
+            <p>Representation and exposure that help students see themselves as future pilots, engineers, drone operators, and technicians – before they decide these fields aren't for them.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -200,7 +494,7 @@
       <div class="footer__inner">
         <div class="footer__brand">
           <h3>The Eden8 Foundation</h3>
-          <p>We design and build community-focused STEAM education programs that expose and inspire children to aviation, aerospace, and career pathways for a future-ready workforce.</p>
+          <p>We design and build community-focused STEAM education to expose and inspire children to aviation, aerospace, and transportation career pathways.</p>
           <nav class="footer__social" aria-label="Social links">
             <a href="https://www.youtube.com/@TheEden8Foundation" target="_blank" rel="noopener" aria-label="YouTube">
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="14" height="14" aria-hidden="true"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
@@ -224,7 +518,7 @@
         <nav class="footer__nav" aria-label="Get Involved">
           <h4>Get Involved</h4>
           <ul role="list">
-            <li><a href="partnerships.html">Partnerships</a></li>
+          <li><a href="partnerships.html">Partnerships</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
