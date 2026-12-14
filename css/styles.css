@@ -1546,6 +1546,12 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   #slideshow-visits > div:last-child { padding: 1.25rem !important; }
   #visits-caption { font-size: 1.15rem !important; margin-bottom: 1rem !important; min-height: 8.4em; }
   .classrooms-header { grid-template-columns: 1fr !important; }
+  .competencies-grid { grid-template-columns: minmax(0, 1fr) !important; gap: 1.5rem !important; }
+  .classrooms-shows { grid-template-columns: minmax(0, 1fr) !important; }
+  .classrooms-shows .e8-dots,
+  .classrooms-shows .e8-counter { top: 0.75rem; bottom: auto !important; }
+  .classrooms-shows .e8-counter { text-shadow: 0 0 4px rgba(0,0,0,0.8); }
+  .classrooms-shows .e8-dots { filter: drop-shadow(0 0 3px rgba(0,0,0,0.8)); }
 
   .nav__links, .nav__cta { display: none; }
   .nav__toggle { display: flex; }
@@ -1561,9 +1567,27 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
     font-size: 1.2rem;
     z-index: 99;
   }
-  .nav.open .nav__links a { color: #ffffff; }
+  .nav.open .nav__links a,
+  [data-theme="light"] .nav.open .nav__links a { color: #ffffff; }
   .nav.open .nav__links a:hover { color: #E8C4A0; }
   .nav.open .nav__cta { display: inline-flex; }
+
+  /* A blurred (scrolled) header would trap the full-screen menu inside it */
+  .nav.open,
+  .nav.open.scrolled {
+    background: transparent;
+    border-color: transparent;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+
+  /* Keep the button above the menu and turn it into a close (X) */
+  .nav__toggle { position: relative; z-index: 101; padding: 12px; margin: -8px -8px -8px 0; }
+  [data-theme="light"] body.dark-hero .nav:not(.scrolled) .nav__toggle span { background: #F2ECE0; box-shadow: 0 0 4px rgba(0,0,0,0.7); }
+  .nav.open .nav__toggle span { background: #ffffff; }
+  .nav.open .nav__toggle span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+  .nav.open .nav__toggle span:nth-child(2) { opacity: 0; }
+  .nav.open .nav__toggle span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
 
   .mission__grid,
   .spotlight__inner,

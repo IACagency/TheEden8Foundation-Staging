@@ -16,11 +16,19 @@ navToggle?.addEventListener('click', () => {
   document.body.style.overflow = isOpen ? 'hidden' : '';
 });
 
+function closeMenu() {
+  nav?.classList.remove('open');
+  navToggle?.setAttribute('aria-expanded', false);
+  document.body.style.overflow = '';
+}
+
 document.querySelectorAll('.nav__links a').forEach(link => {
-  link.addEventListener('click', () => {
-    nav?.classList.remove('open');
-    document.body.style.overflow = '';
-  });
+  link.addEventListener('click', closeMenu);
+});
+
+/* Turning a phone sideways can switch to the desktop nav: unlock scrolling */
+window.matchMedia('(min-width: 769px)').addEventListener('change', e => {
+  if (e.matches) closeMenu();
 });
 
 /* --- Active nav link --- */
