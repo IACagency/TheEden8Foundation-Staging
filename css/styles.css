@@ -1543,6 +1543,8 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 @media (max-width: 768px) {
   #slideshow-visits { grid-template-columns: 1fr !important; }
   #slideshow-visits img { height: 260px !important; }
+  #slideshow-visits > div:last-child { padding: 1.25rem !important; }
+  #visits-caption { font-size: 1.15rem !important; margin-bottom: 1rem !important; min-height: 8.4em; }
   .classrooms-header { grid-template-columns: 1fr !important; }
 
   .nav__links, .nav__cta { display: none; }

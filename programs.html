@@ -249,7 +249,7 @@
         </div>
 
         <script>
-        document.querySelectorAll('.e8-slideshow').forEach(function(ss) {
+        document.querySelectorAll('.e8-slideshow:not(#slideshow-visits)').forEach(function(ss) {
           var slides = ss.querySelector('.e8-slides');
           var total = slides.children.length;
           var cur = 0;
