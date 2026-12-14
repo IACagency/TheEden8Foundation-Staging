@@ -987,6 +987,35 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
 }
 .page-hero--photo .container { position: relative; z-index: 1; }
 
+/* Programs header: photos sit beside the text, never behind it */
+#programs-hero::after { display: none; }
+#programs-hero .hero-bg-slide { background-position: center top !important; }
+
+@media (min-width: 1025px) {
+  #programs-hero .hero-bg-slide {
+    top: 4.5rem !important;
+    left: auto !important;
+    width: 56%;
+    max-width: 740px;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 56px);
+    mask-image: linear-gradient(to right, transparent, #000 56px);
+  }
+  #programs-hero h1,
+  #programs-hero .page-hero__sub { max-width: min(520px, 40vw); }
+  #programs-hero #hero-indicators { left: 22% !important; }
+}
+
+/* Phones and tablets: photo on top, words underneath */
+@media (max-width: 1024px) {
+  #programs-hero { padding-block: 4.5rem 4rem; }
+  #programs-hero #hero-bg-slides {
+    position: relative !important;
+    inset: auto !important;
+    aspect-ratio: 2400 / 1743;
+    margin-block-end: 2rem;
+  }
+}
+
 /* ============================================================
    SECTION — generic
    ============================================================ */
