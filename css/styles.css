@@ -459,7 +459,7 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   position: absolute;
   inset: 0;
   z-index: 0;
-  background-image: url('../assets/images/Eden8%20Hero%204.png');
+  background-image: url('../assets/images/Eden8-Hero-4.jpg');
   background-size: cover;
   background-position: center 20%;
 }
@@ -1643,6 +1643,15 @@ button { cursor: pointer; border: none; background: none; font: inherit; }
   .footer__bottom { flex-direction: column; }
   .spotlight__ctas { flex-direction: column; }
   .hero__actions { flex-direction: column; }
+}
+
+/* Phone and narrow-window hero: keep the headline above the aircraft and readable on the sunset */
+@media (max-width: 768px) {
+  .hero { padding-block-start: 6rem; }
+  .hero__headline em { color: #cfdcff; }
+  .hero__bg-overlay {
+    background: linear-gradient(to bottom, rgba(8,15,34,0.55) 0%, rgba(8,15,34,0.4) 30%, rgba(8,15,34,0) 45%, rgba(8,15,34,0.4) 65%, rgba(8,15,34,0.75) 100%);
+  }
 }
 
 /* ============================================================
